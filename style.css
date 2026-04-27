@@ -1,0 +1,340 @@
+ :root {
+      --bayern-red: #c8102e;
+      --dark: #111111;
+      --light: #ffffff;
+      --gray: #f4f4f4;
+      --text: #222222;
+      --shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+      --radius: 12px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--text);
+      background-color: var(--light);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 18px;
+      color: var(--dark);
+      text-align: center;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 40px;
+      color: #253a64;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(150, 34, 34, 0.95);
+      color: var(--light);
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(205, 183, 183, 0.718);
+    }
+
+    .nav-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 20px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: var(--light);
+      letter-spacing: 0.4px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      color: var(--light);
+      font-size: 0.95rem;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--bayern-red);
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding-top: 70px;
+      display: flex;
+      align-items: center;
+      color: var(--light);
+      background:
+        linear-gradient(rgba(53, 81, 153, 0.714), rgba(38, 81, 121, 0.55)),
+        url("https://images.unsplash.com/photo-1543357480-c60d400e2ef9?auto=format&fit=crop&w=1600&q=80")
+        center/cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 700px;
+      text-align: center;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.3rem);
+      margin-bottom: 14px;
+      color: var(--light);
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: #f0f0f0;
+    }
+
+    .history {
+      background-color: var(--gray);
+    }
+
+    .history-card {
+      background: rgba(38, 81, 121, 0.55);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background:rgba(38, 81, 121, 0.55);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    .card img {
+      height: 260px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 16px;
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      color: var(--dark);
+      font-size: 1.1rem;
+    }
+
+    .role {
+      color: var(--bayern-red);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .coach-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .coach-card {
+      width: min(320px, 100%);
+    }
+
+    .stadium {
+      background-color: rgba(38, 81, 121, 0.55);
+    }
+
+    .stadium-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .stadium-image {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .stadium-text h3 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+      color: var(--dark);
+    }
+
+    .contact-form {
+      max-width: 700px;
+      margin: 0 auto;
+      background: rgba(38, 81, 121, 0.55) ;
+      padding: 28px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-form label {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font: inherit;
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--bayern-red);
+      box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.15);
+    }
+
+    .contact-form textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .btn {
+      background: var(--bayern-red);
+      color: var(--light);
+      border: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #a50d25;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background: var(--dark);
+      color: #e9e9e9;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    .social-links {
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      color: #e9e9e9;
+      transition: color 0.25s ease;
+    }
+
+    .social-links a:hover {
+      color: var(--bayern-red);
+    }
+
+    /* ==============================
+       Responsive Design
+    ============================== */
+    @media (max-width: 992px) {
+      .grid-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stadium-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .nav-content {
+        flex-direction: column;
+        justify-content: center;
+        padding: 10px 0;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .hero {
+        padding-top: 110px;
+      }
+
+      .grid-cards {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .section-title {
+        font-size: 1.7rem;
+      }
+    }
+ 
